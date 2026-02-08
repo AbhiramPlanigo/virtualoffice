@@ -1,0 +1,8 @@
+{
+  "name": "Planigo Virtual Office",
+  "description": "A sophisticated virtual office and employee management system for Planigo (A SpotOn Company), featuring AI-driven insights and a minimal, high-performance interface.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
